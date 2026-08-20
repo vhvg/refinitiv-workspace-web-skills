@@ -1,0 +1,5 @@
+interface:
+  display_name: "Refinitiv Earnings Transcript"
+  short_description: "Download one or many earnings-call transcripts from Refinitiv Workspace"
+  default_prompt: "Use $refinitiv-earnings-transcript to download the requested company's or companies' earnings-call transcript(s) from Refinitiv Workspace."
+  brand_color: "#1F4E79"

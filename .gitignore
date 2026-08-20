@@ -1,0 +1,11 @@
+# Local transcript artifacts
+*.pdf
+batch_manifest.json
+Refinitiv Transcripts/
+
+# Local/system files
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+dist/
