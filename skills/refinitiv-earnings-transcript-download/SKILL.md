@@ -1,9 +1,9 @@
 ---
-name: refinitiv-earnings-transcript
+name: refinitiv-earnings-transcript-download
 description: "Quickly download one or many companies' earnings-call transcripts from an authenticated Refinitiv Workspace session, verify each company and event, and save the original files locally. Do not use for generic public-web transcript searches or automatic translation unless separately requested."
 ---
 
-# Refinitiv Earnings Transcript
+# Refinitiv Earnings Transcript Download
 
 Use this skill when the user asks to find, download, export, or save an earnings-call transcript from Refinitiv Workspace (formerly Eikon). The output is the original Workspace transcript export, not an automatically translated or rewritten version.
 

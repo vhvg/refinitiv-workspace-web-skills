@@ -4,13 +4,13 @@ Reusable Codex/Claude Code skills for operating the Refinitiv Workspace web inte
 
 ## Included skills
 
-- `refinitiv-earnings-transcript`: Download and verify one or more companies' earnings-call transcripts from an authenticated Refinitiv Workspace session.
+- `refinitiv-earnings-transcript-download`: Download and verify one or more companies' earnings-call transcripts from an authenticated Refinitiv Workspace session.
 
 ## Repository layout
 
 ```text
 skills/
-  refinitiv-earnings-transcript/
+  refinitiv-earnings-transcript-download/
 ```
 
 Additional Refinitiv Workspace web skills can be added under `skills/` later.
